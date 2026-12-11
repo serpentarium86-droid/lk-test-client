@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход — <span data-brand-name>Личный кабинет</span></title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="card">
+      <div class="brand" style="justify-content:center;margin-bottom:18px;">
+        <img data-brand-logo src="assets/logo.svg" alt="logo">
+        <span data-brand-name>Личный кабинет</span>
+      </div>
+      <div class="alert" data-demo-badge style="display:none;"></div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="Введите email">
+        </div>
+        <div class="form-group">
+          <label for="password">Пароль</label>
+          <input id="password" type="password" required placeholder="Введите пароль">
+        </div>
+        <button type="submit">Войти</button>
+      </form>
+      <p class="muted" style="text-align:center;margin-top:14px;">
+        <span data-brand-tagline>Личный кабинет</span>
+      </p>
+    </div>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "brand": {
+    "name": "ООО Ромашка",
+    "tagline": "Личный кабинет клиента",
+    "logo": "assets/logo.svg",
+    "primaryColor": "#2563eb",
+    "accentColor": "#f59e0b"
+  },
+  "auth": {
+    "demoMode": true,
+    "loginPlaceholder": "Введите email",
+    "passwordPlaceholder": "Введите пароль"
+  },
+  "links": {
+    "support": "mailto:support@example.com",
+    "telegram": "https://t.me/example"
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет — <span data-brand-name>Личный кабинет</span></title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-requires-auth="true">
+  <header class="topbar">
+    <div class="brand">
+      <img data-brand-logo src="assets/logo.svg" alt="logo">
+      <span data-brand-name>Личный кабинет</span>
+    </div>
+    <nav>
+      <a href="dashboard.html">Главная</a>
+      <a href="profile.html">Профиль</a>
+      <a href="#" data-logout>Выйти</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="card">
+      <h1>Здравствуйте, <span data-user-email>гость</span></h1>
+      <p class="muted">Это демо-дашборд. Здесь будут ваши данные, заказы или услуги.</p>
+    </div>
+    <div class="grid" style="margin-top:20px;">
+      <div class="stat"><div class="value">0</div><div class="label">Активных заказов</div></div>
+      <div class="stat"><div class="value">0 ₽</div><div class="label">Баланс</div></div>
+      <div class="stat"><div class="value">0</div><div class="label">Сообщений</div></div>
+    </div>
+    <div class="card">
+      <h2>Поддержка</h2>
+      <p class="muted">Связаться: <a data-link="support" href="#">support</a> · <a data-link="telegram" href="#">Telegram</a></p>
+    </div>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
